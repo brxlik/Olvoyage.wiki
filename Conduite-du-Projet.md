@@ -17,7 +17,7 @@ Nous avons hésité entre :
 
 
 ### Rapport 6 : Statistiques  
-Quelques difficultés car beaucoup de sous-requêtes et notamment sur le calcul du pourcentage où il fallait exclure les abonnements périmés : un bon moment de réflexion avant de trouver la solution.
+Quelques difficultés car beaucoup de sous-requêtes et notamment sur le calcul du pourcentage où il fallait exclure les abonnements périmés : un bon moment de réflexion car il a fallu décomposer la requête plusieurs fois avant de trouver la solution.
 
 ### Rapport 7 : Top-5 des trains  
 ### Rapport 8 : Clients sans abonnement  
@@ -25,8 +25,13 @@ Quelques difficultés car beaucoup de sous-requêtes et notamment sur le calcul 
 Pas de difficulté rencontrée.
 
 ### Rapport 10 : Réservations « Séniors » de janvier 2017  
+
 ### Rapport 11 : Trains de Paris  
+Beaucoup de jointures. Il fallait prendre le temps d'attribuer la bonne réduction pour la bonne période (semaine ou week-end)
+
 ### Rapport 12 : Popularité des abonnements  
+Pas de difficulté rencontrée.
+
 ### Rapport 13 : Billets des moins de 25 ans 
 Beaucoup de jointures mais pas vraiment de problèmes.
  
