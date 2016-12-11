@@ -1,13 +1,13 @@
-Rapport 1 : Meilleur employé  
+## Rapport 1 : Meilleur employé  
 Difficultés rencontrées : Nous n’avons pas réussi à utiliser la clause ROWNUM ici.
 
-Rapport 2 : Acheteurs réservistes sans billet  
+## Rapport 2 : Acheteurs réservistes sans billet  
 Difficultés rencontrées : Nous avons hésité entre :
 * joindre les tables t_customer et t_reservation directement entre elles en liant r.buyer_id = c.customer_id
 * Ou bien relier t_customer à t_ticket via le customer_id, et t_ticket à t_reservation via le reservation_id
 
 
-Rapport 3 : Première réservation effectuée  
+## Rapport 3 : Première réservation effectuée  
 
 
 Rapport 4 : Titres d’abonnement  
