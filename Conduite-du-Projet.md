@@ -22,6 +22,8 @@ Quelques difficultés car beaucoup de sous-requêtes et notamment sur le calcul 
 ### Rapport 7 : Top-5 des trains  
 ### Rapport 8 : Clients sans abonnement  
 ### Rapport 9 : Vitesse moyenne d’un train  
+Pas de difficulté rencontrée.
+
 ### Rapport 10 : Réservations « Séniors » de janvier 2017  
 ### Rapport 11 : Trains de Paris  
 ### Rapport 12 : Popularité des abonnements  
