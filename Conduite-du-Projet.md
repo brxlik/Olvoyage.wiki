@@ -1,8 +1,8 @@
 ### Rapport 1 : Meilleur employé  
-Difficultés rencontrées : Nous n’avons pas réussi à utiliser la clause ROWNUM ici.
+Nous n’avons pas réussi à utiliser la clause ROWNUM ici.
 
 ### Rapport 2 : Acheteurs réservistes sans billet  
-Difficultés rencontrées : Nous avons hésité entre :
+Nous avons hésité entre :
 * joindre les tables t_customer et t_reservation directement entre elles en liant r.buyer_id = c.customer_id
 * Ou bien relier t_customer à t_ticket via le customer_id, et t_ticket à t_reservation via le reservation_id
 
@@ -17,7 +17,7 @@ Difficultés rencontrées : Nous avons hésité entre :
 
 
 ### Rapport 6 : Statistiques  
-
+Quelques difficultés car beaucoup de sous-requêtes et notamment sur le calcul du pourcentage où il fallait exclure les abonnements périmés : un bon moment de réflexion avant de trouver la solution.
 
 ### Rapport 7 : Top-5 des trains  
 ### Rapport 8 : Clients sans abonnement  
@@ -25,8 +25,16 @@ Difficultés rencontrées : Nous avons hésité entre :
 ### Rapport 10 : Réservations « Séniors » de janvier 2017  
 ### Rapport 11 : Trains de Paris  
 ### Rapport 12 : Popularité des abonnements  
-### Rapport 13 : Billets des moins de 25 ans  
+### Rapport 13 : Billets des moins de 25 ans 
+Beaucoup de jointures mais pas vraiment de problèmes.
+ 
 ### Rapport 14 : Places disponibles  
-### Rapport 15 : Organigramme  
+Le nombre de places restantes sur l'un des trains m'a paru un peu élevé
+
+### Rapport 15 : Organigramme
+Quelques difficultés pour l'indentation
+  
 ### Rapport 16 : Augmentation des coordinateurs  
+Pas de difficulté rencontrée.
+
 ### Rapport 17 : Paiement des réservations  
